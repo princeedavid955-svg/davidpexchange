@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Converter</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+
+<body>
+    <h1>Currency Converter</h1>
+    <form id="converter-form">
+
+        <input type="number" placeholder="Amount" id="amount" required />
+
+        <!-- Dropdown for selecting the currency to convert from -->
+        <select name="" id="from-currency">
+            
+            <option value="GBP">GBP British Pound Sterling</option>
+            
+            <option value="NGN">NGN Nigerian Naira</option>
+           
+            <option value="USD">USD United States Dollar</option>
+           
+            <!-- Add more currencies as needed -->
+        </select>
+
+        <span>to</span>
+
+        <!-- Dropdown for selecting the currency to convert to -->
+        <select name="" id="to-currency">
+           <option value="GBP">GBP British Pound Sterling</option>
+            
+            <option value="NGN">NGN Nigerian Naira</option>
+           
+            <option value="USD">USD United States Dollar</option>
+            <!-- Add more currencies as needed -->
+        </select>
+
+        <!-- submit button to trigger the conversion -->
+        <button type="submit">Convert</button>
+    </form>
+
+
+    <!-- convertion display -->
+    <div id="result"></div>
+
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
